@@ -1,0 +1,10 @@
+dependencies:
+  bash: 0.0.1
+lockfileVersion: 5.2
+packages:
+  /bash/0.0.1:
+    dev: false
+    resolution:
+      integrity: sha512-5hOttlJ2LXV7XmahX/cYwoezrqEGMdy5Uie4dj4yvw4scR0WrJmlQfufqPf24Mt6Bk6SbE9j87k02yBMfoQqVQ==
+specifiers:
+  bash: ^0.0.1
